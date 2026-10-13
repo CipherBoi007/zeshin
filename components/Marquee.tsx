@@ -7,7 +7,7 @@ function Row() {
         <span key={t} className="flex shrink-0 items-center gap-8 pr-8 md:gap-10 md:pr-10">
           <span className="font-script text-[28px] italic leading-none md:text-[34px]">{t}</span>
           <span aria-hidden="true" className="text-[22px] leading-none text-orange">✳</span>
-        </span>
+        </span> 
       ))}
     </>
   );
