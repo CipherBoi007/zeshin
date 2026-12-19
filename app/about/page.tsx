@@ -42,7 +42,7 @@ export default function AboutPage() {
           </div>
           <Reveal className="lg:col-span-5">
             <div className="relative ml-auto max-w-[460px]">
-              <Image src={IMAGES.stairs} alt="Light falling on a plastered staircase" width={800} height={640} className="aspect-[4/5] h-auto w-full object-cover" />
+              <Image src={IMAGES.studio} alt="Zeshin studio interior with warm lighting and wooden furniture" width={800} height={1000} className="aspect-[4/5] h-auto w-full object-cover" />
               <span className="absolute -bottom-4 right-[-8px] rotate-[2deg] border border-line bg-card px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.2em] text-muted">The studio, more or less</span>
             </div>
           </Reveal>

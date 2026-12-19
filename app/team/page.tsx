@@ -9,7 +9,7 @@ import TeamGrid from "@/components/TeamCard";
 export const metadata: Metadata = {
   title: "Team — three people, one studio",
   description:
-    "Zeshin is run by three people: Nandhu S Mahendran (Founder & CEO), Yogesh V (Co-Founder & COO) and Sulthan Syed Ibrahim J (CFO).",
+    "Zeshin is run by three people: Nandhu S Mahendran (Founder & CEO), Yogesh V (Co-Founder & COO) and Sulthan Syed Ibrahim J (Co-Founder & CFO).",
   alternates: { canonical: "/team" },
 };
 

@@ -44,6 +44,7 @@ export const NAV = [
 
 export const IMAGES = {
   stairs: "/images/studio-stairs.svg",
+  studio: "/images/studio.jpg",
   blueprint: "/images/blueprint.jpg",
 };
 
@@ -126,7 +127,7 @@ export const TEAM: TeamMember[] = [
   },
   {
     name: "Sulthan Syed Ibrahim J",
-    role: "CFO",
+    role: "Co-Founder & CFO",
     photo: "/images/team/sulthan.png",
     d: "Owns the finances and client follow-ups — budgets, invoices, and making sure every client gets a clear answer, quickly.",
     links: [
